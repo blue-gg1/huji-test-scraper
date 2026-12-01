@@ -241,9 +241,10 @@ def __main__(CourseIds,Year):
     # AddPdfToGit(CourseIds)
 
 
+__main__(80181, 2026)
 
-for i in Example:
-    __main__(i, 2026)
+# for i in Example:
+#     __main__(i, 2026)
 
 
 ### ait works no cover page
