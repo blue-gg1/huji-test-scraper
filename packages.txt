@@ -1,11 +1,10 @@
-import requests, re, os, glob
-import textwrap, requests, cv2, json
-from PIL import Image, ImageFont, ImageDraw
-import numpy as np
-from random import randint
-import pandas as pd
-import pprint
-from pypdf import PdfWriter, PdfReader
-from pypdf.errors import PdfReadError
-from urllib.parse import urlparse
-from datetime import datetime
+requests
+glob
+textwrap
+cv2
+json
+PIL
+numpy
+pandas
+pprint
+pypdfpip 
