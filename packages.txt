@@ -1,6 +1,5 @@
 requests
 opencv-python
-json
 PIL
 numpy
 pandas
