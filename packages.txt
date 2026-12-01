@@ -1,6 +1,4 @@
 requests
-glob
-textwrap
 cv2
 json
 PIL
