@@ -1,5 +1,5 @@
 requests
-cv2
+opencv-python
 json
 PIL
 numpy
