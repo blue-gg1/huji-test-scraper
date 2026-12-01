@@ -1,6 +1,6 @@
 requests
 opencv-python
-PIL
+pillow
 numpy
 pandas
 pprint
