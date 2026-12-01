@@ -4,7 +4,6 @@ from PIL import Image, ImageFont, ImageDraw
 import numpy as np
 from random import randint
 import pandas as pd
-import pprint
 from pypdf import PdfWriter, PdfReader
 from pypdf.errors import PdfReadError
 from urllib.parse import urlparse
