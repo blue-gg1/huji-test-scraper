@@ -230,7 +230,7 @@ Example = [6126,
 80991,
 ]
 
-
+MakeUplostTests = [80132, 80111]
 
 def __main__(CourseIds,Year):
     PdfHtmlPage = SearchTestDb(CourseIds,Year)
@@ -240,10 +240,10 @@ def __main__(CourseIds,Year):
     # AddPdfToGit(CourseIds)
 
 
-__main__(80181, 2026)
+# __main__(80132, 2026)
 
-# for i in Example:
-#     __main__(i, 2026)
+for i in MakeUplostTests:
+    __main__(i, 2026)
 
 
 ### ait works no cover page
